@@ -377,6 +377,17 @@ flowchart TD
     G --> A
 ```
 
+
+| Wallet / Tag | GMGN Link | Notes |
+| --- | --- | --- |
+| frankdegods (@frankdegods) | gmgn.ai/sol/address/498g1rVnFcnjBjpfw1xyqA1WvgQXUU8RWuELjxkjAayQ | Known for large 30-day profits (previously reported ~$800k+ in a strong month) |
+| AlpacaVulture7 | gmgn.ai/sol/address/AV7PjXHL5JXZ1YoYRoN9Dsstg1x2UciBupMCXcJP8gUz | Frequently tops GMGN-related leaderboards (high realized PnL) |
+| Recent top (1D rank) | gmgn.ai/sol/address/2UzrKyMNx325ddASJKbeDQK7UHg1B3Vi6AWSid5Z3uar | Strong short-term PnL on GMGN rank |
+| cented (@Cented7) | gmgn.ai/sol/address/CyaE1VxvBrahnPWkqm5VsdCvyS2QmNht2UFrKJHga54o | Active high-volume trader often on daily ranks |
+| High win-rate style | gmgn.ai/sol/address/HpADjfq1GzbcckoBjPyWujJ5akq9kBr7wnEFNHQsm38f | Appeared near top of recent 1D ranks with high % returns |
+| DHr6...1qRr | gmgn.ai/sol/address/DHr6UAXDTjY7rwdqWZy6c6mPWzeHs94btnbbNQ3v1qRr | Consistent presence on GMGN ranks with solid ROI |
+
+
 ## License
 MIT License - See LICENSE file for details
 
