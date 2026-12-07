@@ -387,6 +387,30 @@ flowchart TD
 | High win-rate style | gmgn.ai/sol/address/HpADjfq1GzbcckoBjPyWujJ5akq9kBr7wnEFNHQsm38f | Appeared near top of recent 1D ranks with high % returns |
 | DHr6...1qRr | gmgn.ai/sol/address/DHr6UAXDTjY7rwdqWZy6c6mPWzeHs94btnbbNQ3v1qRr | Consistent presence on GMGN ranks with solid ROI |
 
+Here are the others:
+
+[gmgn.ai/sol/address/4LXAFVZUUTdcqLCmgHq2NZmgLB2arRxp9wuYVa6rnx5C](https://gmgn.ai/sol/address/4LXAFVZUUTdcqLCmgHq2NZmgLB2arRxp9wuYVa6rnx5C)
+[gmgn.ai/sol/address/46sFgejsXC9e4rLu9Y4AT5Dh6US8888KyE4rstMUfmmc](https://gmgn.ai/sol/address/46sFgejsXC9e4rLu9Y4AT5Dh6US8888KyE4rstMUfmmc)
+[gmgn.ai/sol/address/DjM7Tu7whh6P3pGVBfDzwXAx2zaw51GJWrJE3PwtuN7s](https://gmgn.ai/sol/address/DjM7Tu7whh6P3pGVBfDzwXAx2zaw51GJWrJE3PwtuN7s)
+[gmgn.ai/sol/address/2XwmK62bxyFkVrz2zSf7zfEdrKJ3tiGXzCqvPM6inkj3](https://gmgn.ai/sol/address/2XwmK62bxyFkVrz2zSf7zfEdrKJ3tiGXzCqvPM6inkj3)
+[gmgn.ai/sol/address/GVsbAYYWAZDWZLLxXMzc8Y1ZSgLXJBD3SoJ5NfX6xQFr](https://gmgn.ai/sol/address/GVsbAYYWAZDWZLLxXMzc8Y1ZSgLXJBD3SoJ5NfX6xQFr)
+[gmgn.ai/sol/address/DS5ZrUiQwSNd1Y14nFKTTwaAxH4PR7gAzE5ac6aLp8cS](https://gmgn.ai/sol/address/DS5ZrUiQwSNd1Y14nFKTTwaAxH4PR7gAzE5ac6aLp8cS)
+[gmgn.ai/sol/address/HcrgHm8SRVMGusPxrimAzK4oNMgLeibPrxwj3tkcHnR3](https://gmgn.ai/sol/address/HcrgHm8SRVMGusPxrimAzK4oNMgLeibPrxwj3tkcHnR3)
+[gmgn.ai/sol/address/9RG3YAuiQBDdG1esnzSXQ55o265to8nVriQhpwcbK6S2](https://gmgn.ai/sol/address/9RG3YAuiQBDdG1esnzSXQ55o265to8nVriQhpwcbK6S2)
+[gmgn.ai/sol/address/D3Rw4bbjC2ZCpwP8LsDrcyCKvj1LhEvdMabhyCaGtShz](https://gmgn.ai/sol/address/D3Rw4bbjC2ZCpwP8LsDrcyCKvj1LhEvdMabhyCaGtShz)
+[gmgn.ai/sol/address/DxQ1iNidsGap2kr14VdEzA8NheqXabfh6fRkvZQbnZVY](https://gmgn.ai/sol/address/DxQ1iNidsGap2kr14VdEzA8NheqXabfh6fRkvZQbnZVY)
+[gmgn.ai/sol/address/4ugDhHJ8XDXAeABmrNmGffFaLbJb9BkPyiFGVSV9ocwo](https://gmgn.ai/sol/address/4ugDhHJ8XDXAeABmrNmGffFaLbJb9BkPyiFGVSV9ocwo)
+[gmgn.ai/sol/address/2heJbC32Tpfcb3nbUb5ER61K11FGZVfVGtVnDm6LDogF](https://gmgn.ai/sol/address/2heJbC32Tpfcb3nbUb5ER61K11FGZVfVGtVnDm6LDogF)
+[gmgn.ai/sol/address/4vw54BmAogeRV3vPKWyFet5yf8DTLcREzdSzx4rw9Ud9](https://gmgn.ai/sol/address/4vw54BmAogeRV3vPKWyFet5yf8DTLcREzdSzx4rw9Ud9)
+[gmgn.ai/sol/address/ardinRsN1mNYVeoJWTBsWeYeXvuR9UUDGMsCDKpb6AT](https://gmgn.ai/sol/address/ardinRsN1mNYVeoJWTBsWeYeXvuR9UUDGMsCDKpb6AT)
+[gmgn.ai/sol/address/Bi4rd5FH5bYEN8scZ7wevxNZyNmKHdaBcvewdPFxYdLt](https://gmgn.ai/sol/address/Bi4rd5FH5bYEN8scZ7wevxNZyNmKHdaBcvewdPFxYdLt)
+[gmgn.ai/sol/address/5B79fMkcFeRTiwm7ehsZsFiKsC7m7n1Bgv9yLxPp9q2X](https://gmgn.ai/sol/address/5B79fMkcFeRTiwm7ehsZsFiKsC7m7n1Bgv9yLxPp9q2X)
+[gmgn.ai/sol/address/G3eWaBWuboTjBARo2otA6o3GEg9LFkd1Pf7N3yw8sSz1](https://gmgn.ai/sol/address/G3eWaBWuboTjBARo2otA6o3GEg9LFkd1Pf7N3yw8sSz1)
+[gmgn.ai/sol/address/AkdyLSqHEkRVj5nfZGnmQFvXNTuEMAeximRgdin4vxg9](https://gmgn.ai/sol/address/AkdyLSqHEkRVj5nfZGnmQFvXNTuEMAeximRgdin4vxg9)
+[gmgn.ai/sol/address/4UWaH6J8iLjP8Ajmx1hiKYsVFyvCNUGuxaWWVzpzNZMc](https://gmgn.ai/sol/address/4UWaH6J8iLjP8Ajmx1hiKYsVFyvCNUGuxaWWVzpzNZMc)
+[gmgn.ai/sol/address/C1BwbXwZDPNtwqtmbWuGuTMCRPGcekk47Ut1zt7e9E5H](https://gmgn.ai/sol/address/C1BwbXwZDPNtwqtmbWuGuTMCRPGcekk47Ut1zt7e9E5H)
+
+
 
 ## License
 MIT License - See LICENSE file for details
